@@ -61,6 +61,7 @@ Entries are **tools that plan, use tools, or run multi-step workflows** — not 
 - [Notion AI](https://www.notion.so/product/ai) — In-workspace AI for writing, summarization, and light automation inside Notion.
 - [Otter.ai](https://otter.ai) — Meeting transcription and summarization with action-item style outputs.
 - [Reclaim](https://reclaim.ai) — Smart calendar assistant that defends focus time and schedules meetings automatically.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Shortwave](https://www.shortwave.com) — AI email client with search, triage, and drafting oriented toward busy inboxes.
 - [Zapier Agents](https://zapier.com) — Agent-style automation on top of Zapier’s integration graph (see Zapier’s agents documentation).
 
